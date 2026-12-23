@@ -1,5 +1,5 @@
 # Getting started
 
-[Home](Home)
+[Home](Home) · [Installation](Installation) · [Quick Start](Quick-Start)
 
-Read the authoritative [getting started guide](https://github.com/Jride-Dev/DIYILC/blob/8d5540a29e411e0ba6bd54f3acb6130cb71e6c28/docs/getting-started/installation.md). This Wiki page is maintained navigation; the linked repository document contains the current instructions.
+Open **File > Open Strat example** and use **File > Save As** to keep a practice copy in Documents. [Read the illustrated guide](https://github.com/Jride-Dev/DIYILC/blob/main/INSTALL.md).
